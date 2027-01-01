@@ -1,27 +1,27 @@
 {
   "current": {
-    "amountConverted": 1756,
+    "amountConverted": 1751.5,
     "colIndex": 34,
-    "realValue": 5164.7,
+    "realValue": 5151.4,
     "colLevel": "city"
   },
   "displayCurrency": "USD",
   "fx": {
-    "offerVsCurrentPct": 117.6
+    "offerVsCurrentPct": 111.7
   },
   "notes": [
     "Exchange rates are today's rates.",
     "Cost-of-living indices are approximate, manually curated (updated 2026-07-06)."
   ],
   "offer": {
-    "amountConverted": 3821.7,
+    "amountConverted": 3708.6,
     "colIndex": 55,
-    "realValue": 6948.5,
+    "realValue": 6742.9,
     "colLevel": "city"
   },
   "real": {
     "available": true,
-    "offerVsCurrentPct": 34.5
+    "offerVsCurrentPct": 30.9
   },
-  "verdict": "The offer is worth about 118% more by exchange rate, and about 34% more in real purchasing power."
+  "verdict": "The offer is worth about 112% more by exchange rate, and about 31% more in real purchasing power."
 }
